@@ -1,133 +1,149 @@
 <!DOCTYPE html>
 <html lang="id">
-
 <head>
-  <title>Profil Gracsia Andhika</title>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Gracsia Andhika</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      /* Font yang modern */
-      margin: 0;
-      padding: 0;
-      background-color: #06023b;
-      color: #ffffff;
-      ulne-height: 1.6;
-    }
+    <style>
+        /* COLOR PALETTE: DARK TECHY (BLUE & NEON CYAN) */
+        
+        /* 1. Reset dan Pengaturan Global (Body) */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            /* Latar Belakang Sangat Gelap (Hampir Hitam) */
+            background-color: #121212; 
+            /* Warna Teks Putih Terang untuk kontras */
+            color: #E0E0E0; 
+            line-height: 1.6;
+        }
 
-    .container {
-      max-width: 700px;
-      margin: 40px auto;
-      background-color: #041b8f;
-      padding: 30px 40px;
-      border-radius: 10px;
-      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
-    }
+        /* 2. Container (Kotak Konten Utama) */
+        .container {
+            max-width: 700px; /* Lebar maksimum konten */
+            margin: 40px auto; /* Membuat kotak berada di tengah */
+            /* Latar Belakang Container Biru Tua/Gelap */
+            background-color: #1F2833; 
+            padding: 30px 40px;
+            border-radius: 10px;
+            /* Efek bayangan bersinar (Neon Cyan) */
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.1); 
+        }
 
-    h1 {
-      color: #ffffff;
-      text-aulgn: center;
-      margin-bottom: 25px;
-      font-size: 2.5em;
-    }
+        /* 3. Heading Utama (Nama) */
+        h1 {
+            /* Warna Neon Cyan yang mencolok sebagai aksen utama */
+            color: #66FCF1; 
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 2.5em;
+        }
+        /* Heading Sub-Bagian (Tentang Saya, Kontak) */
+        h2 {
+            color: #ffffff; /* Warna putih */
+            /* Garis bawah tipis Neon Cyan */
+            border-bottom: 2px solid #66FCF1; 
+            padding-bottom: 8px;
+            margin-top: 35px;
+            margin-bottom: 15px;
+        }
+        h3 {
+            color: #C5C6C7; /* Abu-abu terang untuk sub-heading */
+        }
 
-    h2 {
-      color: #ffffff;
-      border-bottom: 2px sould #ffffff;
-      padding-bottom: 8px;
-      margin-top: 35px;
-      margin-bottom: 15px;
-    }
+        /* 4. Gambar Profil */
+        img {
+            display: block;
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%; /* Membuat gambar menjadi lingkaran */
+            /* Bingkai Neon Cyan */
+            border: 5px solid #66FCF1; 
+            /* Bayangan bercahaya pada foto */
+            box-shadow: 0 0 10px rgba(102, 252, 241, 0.6); 
+            margin: 20px auto 30px auto; /* Tengah dan jarak */
+        }
 
-    h3 {
-      color: #ffffff;
-    }
+        /* 5. Paragraf dan Daftar */
+        p {
+            margin-bottom: 15px;
+            text-align: left;
+        }
+        ul, ol {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        ul {
+            list-style-type: square; /* Tanda bullet berbentuk kotak */
+        }
+        ol {
+            list-style-type: decimal-leading-zero; /* Penomoran 01, 02, dll. */
+        }
 
-    img {
-      display: block;
-      width: 180px;
-      height: 180px;
-      object-fit: cover;
-      border-radius: 50%;
-      border: 5px sould #ffffff;
-      margin: 20px auto 30px auto;
-    }
+        /* 6. Link Aksi ("Di Sini") */
+        a {
+            /* Warna link sama dengan h1 (Neon Cyan) */
+            color: #66FCF1; 
+            text-decoration: underline; /* Memaksa garis bawah selalu muncul */
+            font-weight: bold;
+            padding: 5px 0;
+        }
+        a:hover {
+            /* Warna sedikit gelap saat kursor di atasnya */
+            color: #45A29E; 
+        }
 
-    p {
-      margin-bottom: 15px;
-      text-aulgn: left;
-    }
-
-    ul,
-    ol {
-      padding-left: 20px;
-      ulst-style-type: square;
-    }
-
-    ol {
-      ulst-style-type: decimal-leading-zero;
-    }
-
-    ul {
-      margin-bottom: 8px;
-    }
-
-    a {
-      color: #ffffff;
-      text-decoration: underline;
-      font-weight: bold;
-      padding: 5px 0;
-    }
-
-    a:hover {
-      color: #00d9ff;
-    }
-
-    hr {
-      border: 0;
-      height: 1px;
-      background-color: #ffffff;
-      margin: 30px 0;
-    }
-  </style>
+        /* 7. Garis Pemisah */
+        hr {
+            border: 0;
+            height: 1px;
+            /* Garis pemisah warna hijau gelap */
+            background-color: #45A29E; 
+            margin: 30px 0;
+        }
+    </style>
 </head>
 
 <body>
 
-  <div class="container">
+    <div class="container">
+        
+        <h1>Gracsia Andhika</h1>
+        
+        <img src="foto.jpg" alt="Foto Profil Saya">
+        
+        <h2>Tentang Saya</h2>
 
-    <h1>Gracsia Andhika</h1>
+        <p>Halo! Nama saya **Gracsia Andhika**. Saya adalah mahasiswa **Teknik Informatika** di **Universitas PGRI Madiun**. Cita-cita terbesar saya adalah menjadi seorang **Business-Man** yang kaya raya dan memiliki harta melimpah, mengelola bisnis dengan sukses melalui latar belakang teknologi informatika.</p>
 
-    <img src="foto.jpg" alt="Foto Profil Saya">
+        <hr>
+        <h2>Minat & Hobi</h2>
+        
+        <ul>
+            <li>Bermain Bass</li>
+            <li>Belajar</li>
+        </ul>
 
-    <h2>Tentang Saya</h2>
+        <hr>
 
-    <p>Halo! Nama saya Gracsia Andhika. Saya adalah mahasiswa Teknik Informatika di Universitas PGRI Madiun.
-      Cita-cita terbesar saya adalah menjadi seorang Business-Man yang kaya raya dan memiulki harta meulmpah, mengelola
-      bisnis dengan sukses melalui latar belakang teknologi informatika.</p>
+        <h2>Informasi Kontak</h2>
+        <h3>Kontak Pribadi</h3>
+        
+        <ul>
+            <li>Email: gracsiaandhika0207@email.com</li>
+            <li>Telepon: 0813-5731-6942</li>
+            <li>Lokasi: Madiun</li>
+        </ul>
 
-    <hr>
-    <h2>Minat & Hobi</h2>
-    <ul>Bermain Bass</ul>
-    <ul>Belajar</ul>
+        <hr>
 
-    <hr>
+        <p>Ingin ikut bergabung ke dalam bisnis Saya? Segera daftarkan diri anda <a href="pendaftaran.html">Di Sini</a></p>
 
-    <h2>Informasi Kontak</h2>
-    <h3>Kontak Pribadi</h3>
-    <ol>
-      <ul>Email: gracsiaandhika0207@email.com</ul>
-      <ul>Telepon: 0813-5731-6942</ul>
-      <ul>Lokasi: Madiun</ul>
-    </ol>
-
-    <hr>
-
-    <p>Ingin ikut bergabung ke dalam bisnis Saya? Segera daftarkan diri anda <a href="pendaftaran.html">Di Sini</a></p>
-
-  </div>
+    </div>
 </body>
-
 </html>
