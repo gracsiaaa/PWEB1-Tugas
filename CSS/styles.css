@@ -1,0 +1,166 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #121212;
+  color: #E0E0E0;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  background-color: #1F2833;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.1);
+}
+
+h1 {
+  color: #66FCF1;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2.5em;
+  border-bottom: 2px solid #66FCF1;
+  padding-bottom: 10px;
+}
+
+h2 {
+  color: #ffffff;
+  margin-top: 35px;
+  margin-bottom: 15px;
+}
+
+h3 {
+  color: #C5C6C7;
+}
+
+/* General Link Styling */
+a {
+  color: #66FCF1;
+  text-decoration: underline;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #45A29E;
+}
+
+/* --- Profile Specific (index.html) --- */
+
+.profile-img {
+  display: block;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #66FCF1;
+  box-shadow: 0 0 10px rgba(102, 252, 241, 0.6);
+  margin: 20px auto 30px auto;
+}
+
+/* --- Form Specific (pendaftaran.html) --- */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+}
+
+th,
+td {
+  border: 1px solid #45A29E;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #0B0E13;
+  color: #66FCF1;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  color: #C5C6C7;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+  width: calc(100% - 24px);
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #45A29E;
+  border-radius: 5px;
+  background-color: #0B0E13;
+  color: #E0E0E0;
+}
+
+.radio-group,
+.checkbox-group {
+  display: flex;
+  gap: 20px;
+  margin-top: 5px;
+}
+
+.radio-group label,
+.checkbox-group label {
+  display: inline;
+  font-weight: normal;
+}
+
+button[type="submit"] {
+  background-color: #66FCF1;
+  color: #121212;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+  background-color: #45A29E;
+}
+
+.video-container {
+  margin: 40px 0;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 3px solid #66FCF1;
+  border-radius: 8px;
+}
+
+.link-button a {
+  text-decoration: none;
+  padding: 10px 15px;
+  border: 1px solid #66FCF1;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.link-button a:hover {
+  background-color: #66FCF1;
+  color: #121212;
+}
