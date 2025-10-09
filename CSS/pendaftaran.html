@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <title>Formulir Pendaftaran Mahasiswa</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+    <div>
+
+        <h1>Formulir Pendaftaran Mahasiswa</h1>
+
+        <h2>Tabel Biodata (Contoh)</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Deskripsi</th>
+                    <th>Data Anda</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Nama</td>
+                    <td>Gracsia Andhika</td>
+                </tr>
+                <tr>
+                    <td>NIM</td>
+                    <td>2305101137</td>
+                </tr>
+                <tr>
+                    <td>Jurusan</td>
+                    <td>Teknik Informatika</td>
+                </tr>
+                <tr>
+                    <td>Email</td>
+                    <td>gracsiaandhika0207@email.com</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Mata Kuliah & Hobi</h2>
+
+        <h3>Mata Kuliah Favorit</h3>
+        <ol>
+            <li>Struktur Data</li>
+            <li>Pemrograman Web Dasar</li>
+            <li>Sistem Operasi</li>
+        </ol>
+
+        <h3>Hobi Anda</h3>
+        <ul>
+            <li>Bermain Bass</li>
+            <li>Belajar Teknologi Baru</li>
+            <li>Coding Projek Sederhana</li>
+        </ul>
+
+        <h2>Formulir Pendaftaran Acara</h2>
+        <!-- ACTION mengarah ke prank.html sesuai permintaan Anda -->
+        <form action="prank.html" method="get">
+
+            <div>
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" id="nama" name="nama_lengkap" required>
+            </div>
+            <br>
+
+            <div>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email_pendaftar" required>
+            </div>
+            <br>
+
+            <div>
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password_user" required>
+            </div>
+            <br>
+
+            <div>
+                <label>Jenis Kelamin</label>
+                <input type="radio" id="pria" name="jenis_kelamin" value="pria">
+                <label for="pria">Pria</label>
+                <input type="radio" id="wanita" name="jenis_kelamin" value="wanita">
+                <label for="wanita">Wanita</label>
+            </div>
+            <br>
+
+            <div>
+                <label for="jurusan">Jurusan Saat Ini</label>
+                <select id="jurusan" name="jurusan" required>
+                    <option value="" disabled selected>Pilih Jurusan</option>
+                    <option value="ti">Teknik Informatika</option>
+                    <option value="si">Sistem Informasi</option>
+                    <option value="el">Teknik Elektro</option>
+                </select>
+            </div>
+            <br>
+
+            <div>
+                <label>Hobi (Pilih Minimal Satu)</label>
+                <input type="checkbox" id="coding" name="hobi[]" value="coding">
+                <label for="coding">Coding</label>
+                <input type="checkbox" id="musik" name="hobi[]" value="musik">
+                <label for="musik">Musik/Band</label>
+                <input type="checkbox" id="game" name="hobi[]" value="game">
+                <label for="game">Gaming</label>
+            </div>
+            <br>
+
+            <button type="submit">DAFTAR SEKARANG</button>
+        </form>
+
+        <h2>Video Inspirasi Web Dev</h2>
+        <!-- Video Embed. Hapus atribut styling (class) -->
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/dxUFzC0CRyI" title="YouTube video player"
+            frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen></iframe>
+        <br>
+
+        <div>
+            <a href="index.html">Kembali ke Halaman Profil</a>
+        </div>
+        <br>
+
+    </div>
+</body>
+
+</html>
